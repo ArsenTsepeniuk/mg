@@ -1,0 +1,26 @@
+{
+  "name": "FitPlan",
+  "short_name": "FitPlan",
+  "description": "Персональний план харчування, тренувань і покупок",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F6F2",
+  "theme_color": "#167A3E",
+  "lang": "uk",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "scope": "./"
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FitPlan</title>
+  <meta name="description" content="Персональний план харчування, тренувань і покупок">
+  <meta name="theme-color" content="#167A3E">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="img/icon-192.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/onboarding.css">
+</head>
+<body>
+  <div id="app">
+    <nav id="nav" aria-label="Основна навігація" hidden></nav>
+    <main id="view"></main>
+  </div>
+  <div id="modal" class="modal" hidden></div>
+  <button id="assistant-launch" class="primary" type="button" hidden>✦ Помічник</button>
+  <dialog id="assistant-dialog" aria-labelledby="assistant-title">
+    <header class="between"><div><h2 id="assistant-title">✦ Помічник FitPlan</h2><span class="ai-context mut sm"></span></div><button type="button" class="btn ai-close" aria-label="Закрити чат">Закрити</button></header>
+    <div id="ai-connection" class="mut sm" role="status">Перевіряю підключення…</div>
+    <div class="ai-quick" aria-label="Швидкі дії"></div>
+    <div class="ai-log" role="log" aria-label="Розмова"></div>
+    <div class="ai-status sm" role="status"></div>
+    <form><label for="ai-message">Повідомлення</label><div class="row"><input id="ai-message" class="grow" name="message" maxlength="1200" placeholder="Наприклад, підбери обід до 15 хв" required><button class="primary" type="submit">Надіслати</button></div></form>
+    <small class="mut">Вільний чат надсилає текст і короткий контекст розмови до моделі. Швидкі дії працюють на пристрої.</small>
+  </dialog>
+  <noscript>Для роботи FitPlan потрібен JavaScript.</noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/data2.js"></script>
+  <script src="js/data3.js"></script>
+  <script src="js/data4.js"></script>
+  <script src="js/data5.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/engine2.js"></script>
+  <script src="js/profile-setup.js"></script>
+  <script src="js/exercise-media.js"></script>
+  <script src="js/exercise-muscles.js"></script>
+  <script src="js/exercise-schemes.js"></script>
+  <script src="js/exercise-cards.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/views2.js"></script>
+  <script src="js/actions.js"></script>
+  <script src="js/actions2.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/native.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/assistant.js"></script>
+  <script src="js/onboarding.js"></script>
+  <script src="js/boot.js"></script>
+</body>
+</html>

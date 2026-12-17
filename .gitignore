@@ -1,0 +1,10 @@
+server/data/
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+*.db
+mobile/www/
+mobile/node_modules/
+mobile/android/
+mobile/ios/
